@@ -1,0 +1,2 @@
+# Plateforme-g-n-rique-de-supervision-et-d-automatisation-par-capteurs
+Le stress hydrique et la hausse du prix de l'énergie poussent agriculteurs, collectivités et gestionnaires de bâtiments à piloter finement leurs ressources. Une exploitation qui irrigue selon l'humidité du sol et un bâtiment qui règle son chauffage selon l'occupation suivent le même schéma : capteurs mesurent,règles décident , actionneurs agissent.
